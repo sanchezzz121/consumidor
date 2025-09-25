@@ -1,0 +1,106 @@
+.hero{
+    height: 100vh;
+    
+}
+
+#Home{
+  background-image: url("../img/home/vitaly-gariev-iPheGw7_UaI-unsplash.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#Servicos{
+    min-height: 100vh;
+}
+
+.swiper-slide .card {
+  height: 350px; 
+}
+
+.navbar .nav-link {
+  color: #07abff;   
+}
+
+.navbar .nav-link.active {
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+  color: rgb(255, 255, 255);
+}
+#mainNav {
+  background: transparent;
+  padding: 1.5rem 2rem;
+  transition: all 0.4s ease-in-out;
+}
+
+#mainNav.navbar-shrink {
+  background: rgba(0, 0, 0, 0.9);
+  padding: 2.2rem 2rem;  
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+}
+
+#mainNav .nav-link {
+  color: #07abff;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* underline animado */
+#mainNav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #fff;
+  transition: width 0.3s ease;
+}
+
+#mainNav .nav-link:hover {
+  color: #fff;
+}
+
+#mainNav .nav-link:hover::after {
+  width: 100%;
+}
+
+#mainNav .nav-link.active {
+  color: #fff;
+  font-weight: 600;
+}
+
+#mainNav .nav-link.active::after {
+  width: 100%; 
+}
+
+
+
+#Servicos{
+  background-color: rgb(30, 30, 30);
+}
+
+.formulario{
+  background-image: url("../img/form/thomas-lefebvre-gp8BLyaTaA0-unsplash.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+
+.cardService:hover{
+  transform: scale(1.1);
+  z-index: 10;
+  border-color: #07abff;
+  
+}
+
+
+
+.cardService{
+  transition: transform 0.2s ease;
+}
